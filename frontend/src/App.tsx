@@ -1,11 +1,13 @@
+import Main from "./components/layouts/Main";
+
 function App() {
   return (
     <>
-      <div className="p-8">
-        <h1 className="font-medium text-2xl">Hello world</h1>
+      <div className="bg-linear-120 from-sky-200 to-sky-100 min-h-screen min-w-screen h-full w-full">
+        <Main />
       </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

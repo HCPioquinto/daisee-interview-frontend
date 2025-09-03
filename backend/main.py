@@ -7,6 +7,7 @@ from src.routes import (
 from src.middleware.auth import AuthMiddleware
 from src.utils.database import close_connection_pool
 from fastapi.openapi.utils import get_openapi
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(
     title="Movie Rental API",
